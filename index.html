@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>060青悦</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+           color: black;
+            font-size: 20px;
+        }
+        .yijihezi{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width:150px;
+            height: 400px;
+            margin: auto;
+        }
+        .yijiliebiao>li{
+            float: left;
+            background-color: #eee;
+            width: 150px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 2px 3px;
+            border-radius: 7px;
+        }
+        .erjihezi,.sanjihezi,.sijihezi{
+            position: absolute;
+            width: 150px;
+            height: 120px;
+            background-color: #eee;
+            border-radius: 2px;
+            display: none;
+            right: 380px;
+            border-radius: 7px;
+        }
+        .erjiliebiao,.sanjiliebiao,.sijiliebiao{
+            padding: 0px;
+        }
+        .erjiliebiao>li,.sanjiliebiao>li,.sijiliebiao>li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 12px;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.sanjihezi{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.sijihezi{
+            display: block;
+        }
+        .erjiliebiao,.sanjiliebiao,.sijiliebiao{
+            width: 150px;
+            height: 40px;
+            position: absolute;
+            right: 0px;
+            top: 0px;
+            border-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+    <li class="sb1">
+        <a href="#">电视剧</a>
+        <div class="erjihezi">
+            <ul class="erjiliebiao">
+                <li><a href="#">无尽的尽头</a></li>
+                <li><a href="#">漂白</a></li>
+                <li><a href="#">命悬一生</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="sb2">
+        <a href="#">动漫</a>
+        <div class="sanjihezi">
+            <ul class="sanjiliebiao">
+                <li><a href="#">金牌得主</a></li>
+                <li><a href="#">鬼灭之刃</a></li>
+                <li><a href="#">雾山五行</a></li>
+            </ul>
+        </div>
+    </li>
+    <li class="sb3">
+        <a href="#">电影</a>
+        <div class="sijihezi">
+            <ul class="sijiliebiao">
+                <li><a href="#">疯狂动物城</a></li>
+                <li><a href="#">小妇人</a></li>
+                <li><a href="#">无名之辈</a></li>
+            </ul>
+        </div>
+    </li>
+    </ul>
+    </div>
+</body>
+</html>
